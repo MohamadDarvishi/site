@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fa-IR">
+<html lang="fa-IR" dir="rtl">
   <head>
     <meta charset="UTF-8">
     <title>راهنما | فونت آراد</title>
@@ -13,38 +13,11 @@
     <link type="text/css" rel="stylesheet" href="../css/default-style.css">
     <link type="text/css" rel="stylesheet" href="css/style.css">
     <link type="text/css" rel="stylesheet" href="../../css/font.css">
-</head>
+<link rel="stylesheet" href="../../studio/legacy.css"></head>
 
-<div id="header"></div>
 
-<script>
-  fetch("../html/header.html")
-    .then(response => response.text())
-    .then(data => {
-      document.getElementById("header").innerHTML = data;
-    });
 
-	function toggleDropdown() {
-			var dropdown = document.getElementById("dropdown");
-			if (dropdown.style.display === "block") {
-				dropdown.style.display = "none";
-			} else {
-				dropdown.style.display = "block";
-			}
-		}
-	
-		window.onclick = function(event) {
-			if (!event.target.closest('.dropdown-btn')) {
-				var dropdowns = document.getElementsByClassName("dropdown-content");
-				for (var i = 0; i < dropdowns.length; i++) {
-					var openDropdown = dropdowns[i];
-					if (openDropdown.style.display === "block") {
-						openDropdown.style.display = "none";
-					}
-				}
-			}
-		}
-</script>
+
 
 <script>
   // هنگام بارگیری صفحه
@@ -83,7 +56,7 @@ $('#closeButton').click(function() {
 </script>
 
 
-<body>
+<body class="legacy-page"><nav class="legacy-nav" aria-label="Site navigation"><a class="legacy-brand" href="../../index.html"><img src="../../icon.png" alt=""><span>محمد درویشی<small>فونت های آزاد</small></span></a><div class="legacy-links"><a href="../../index.html#collection">فونت‌ها</a></div><details><summary>فارسی ⌄</summary><div><a lang="fa" href="fa/index.html">فارسی</a><a lang="en" href="en/index.html">English</a><a lang="ar" href="ar/index.html">العربية</a></div></details></nav>
 
 <h3><a href="Help.pdf">فایل PDF راهنمای استفاده از فونت</a></h3>
   <div class="faq">
